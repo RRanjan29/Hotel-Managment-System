@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Order - Royal Palace Hotel</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="order.html">Order</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" style="height: 400px;">
+    <div class="hero-content">
+      <h1>Your Order</h1>
+      <p>Review and Confirm Your Order</p>
+    </div>
+  </section>
+
+  <!-- Order Section -->
+  <section>
+    <div class="container">
+      <div class="order-container">
+        <!-- Order Items -->
+        <div class="order-items">
+          <h2>Order Items</h2>
+          <div id="orderItems">
+            <!-- Order items will be rendered by JavaScript -->
+            <div class="empty-order">
+              <div class="empty-order-icon">🛒</div>
+              <p>Your order is empty</p>
+              <p style="color: #7f8c8d; font-size: 0.9rem; margin-top: 1rem;">
+                Go to <a href="menu.html" style="color: #f39c12; text-decoration: none; font-weight: 600;">Menu</a> to add items
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Order Summary -->
+        <div class="order-summary" id="orderSummary">
+          <h3>Order Summary</h3>
+          <div class="summary-row">
+            <span class="summary-label">Total Items:</span>
+            <span class="summary-value">0</span>
+          </div>
+          <div class="summary-row">
+            <span class="summary-label">Subtotal:</span>
+            <span class="summary-value">₹0.00</span>
+          </div>
+          <div class="summary-row">
+            <span class="summary-label">Tax (5%):</span>
+            <span class="summary-value">₹0.00</span>
+          </div>
+          <div class="summary-row">
+            <span class="summary-label">Delivery:</span>
+            <span class="summary-value">₹50.00</span>
+          </div>
+          <div class="summary-row">
+            <span class="summary-label">Total Amount:</span>
+            <span class="summary-value">₹0.00</span>
+          </div>
+          <div class="order-actions">
+            <button class="checkout-btn" onclick="checkout()">Checkout</button>
+            <button class="clear-btn" onclick="clearOrder()">Clear Order</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Information Section -->
+  <section style="background-color: #ecf0f1;">
+    <div class="container">
+      <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 2rem; color: #2c3e50;">
+        Why Order From Us?
+      </h2>
+      
+      <div class="cards-grid">
+        <div class="card">
+          <div class="card-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+            ⚡
+          </div>
+          <div class="card-content">
+            <h3>Fast Delivery</h3>
+            <p>Quick delivery to your home within 30-45 minutes. Your food arrives hot and fresh.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+            💯
+          </div>
+          <div class="card-content">
+            <h3>Quality Assured</h3>
+            <p>Every item is prepared fresh and packed carefully to ensure the best quality.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+            🛡️
+          </div>
+          <div class="card-content">
+            <h3>Safe & Hygienic</h3>
+            <p>We maintain the highest standards of hygiene and food safety in preparation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Instructions Section -->
+  <section>
+    <div class="container">
+      <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 2rem; color: #2c3e50;">
+        Order Instructions
+      </h2>
+      
+      <div style="background-color: #ecf0f1; padding: 2rem; border-radius: 8px;">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+          <div>
+            <h4 style="color: #e74c3c; margin-bottom: 1rem;">📝 Step 1: Review Your Order</h4>
+            <p style="color: #7f8c8d;">
+              Check all items in your cart. You can increase/decrease quantities or remove items as needed.
+            </p>
+          </div>
+          <div>
+            <h4 style="color: #e74c3c; margin-bottom: 1rem;">💳 Step 2: Proceed to Checkout</h4>
+            <p style="color: #7f8c8d;">
+              Click the "Checkout" button to proceed with payment. We accept all major payment methods.
+            </p>
+          </div>
+          <div>
+            <h4 style="color: #e74c3c; margin-bottom: 1rem;">🚚 Step 3: Enjoy Your Meal</h4>
+            <p style="color: #7f8c8d;">
+              Your order will be prepared fresh and delivered to your location within the estimated time.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2024 Royal Palace Hotel. All rights reserved.</p>
+    <p>Serving excellence in culinary arts since 2004</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
